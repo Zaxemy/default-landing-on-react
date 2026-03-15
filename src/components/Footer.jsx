@@ -49,7 +49,7 @@ const Footer = () => {
               </a>
 
               <a
-                href="https://www.youtube.com/@denchik32_it"
+                href="/"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Linkedn"
